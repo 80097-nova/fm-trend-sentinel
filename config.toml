@@ -1,0 +1,33 @@
+# Look of the futuristic app (dark "mission control" theme).
+# This file only changes colours and fonts. It does not change any number.
+
+[theme]
+base = "dark"
+primaryColor = "#00e5ff"
+backgroundColor = "#05070f"
+secondaryBackgroundColor = "#0d1528"
+textColor = "#e6f1ff"
+linkColor = "#00e5ff"
+borderColor = "#1b2747"
+showWidgetBorder = true
+baseRadius = "0.7rem"
+buttonRadius = "0.6rem"
+font = "Space Grotesk:https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap, sans-serif"
+headingFont = "Orbitron:https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&display=swap, sans-serif"
+codeFont = "JetBrains Mono:https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap, monospace"
+greenColor = "#3dff9a"
+redColor = "#ff3d71"
+yellowColor = "#ffc83d"
+blueColor = "#00e5ff"
+violetColor = "#b26bff"
+orangeColor = "#ff8a3d"
+chartCategoricalColors = ["#00e5ff", "#b26bff", "#ff8a3d", "#ff4fd8", "#2dd4bf", "#ffd84d"]
+dataframeHeaderBackgroundColor = "#0a1124"
+
+[theme.sidebar]
+backgroundColor = "#070b18"
+secondaryBackgroundColor = "#0f1830"
+borderColor = "#1b2747"
+
+[client]
+toolbarMode = "minimal"
